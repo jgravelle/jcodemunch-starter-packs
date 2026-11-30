@@ -46,8 +46,8 @@
     }
   },
   "fastapi": {
-    "version": "2026.11.23",
-    "engine": "1.108.485",
+    "version": "2026.11.30",
+    "engine": "1.108.510",
     "repos": {
       "fastapi/fastapi": "05e6df7e906c3decba377c37548019973f40bf15"
     },
@@ -59,12 +59,12 @@
         "fastapi/fastapi"
       ],
       "free": false,
-      "version": "2026.11.23",
+      "version": "2026.11.30",
       "filename": "fastapi.zip",
       "symbols": 15992,
       "size_mb": 2.31,
       "size": "2.31 MB",
-      "indexed_date": "2026.11.23",
+      "indexed_date": "2026.11.30",
       "licenses": [
         {
           "repo": "fastapi/fastapi",
@@ -102,8 +102,8 @@
     }
   },
   "flask": {
-    "version": "2026.11.23",
-    "engine": "1.108.485",
+    "version": "2026.11.30",
+    "engine": "1.108.510",
     "repos": {
       "pallets/flask": "49943b5a94413a530761350f04e896f76e8d620e"
     },
@@ -115,12 +115,12 @@
         "pallets/flask"
       ],
       "free": false,
-      "version": "2026.11.23",
+      "version": "2026.11.30",
       "filename": "flask.zip",
       "symbols": 2258,
       "size_mb": 0.39,
       "size": "0.39 MB",
-      "indexed_date": "2026.11.23",
+      "indexed_date": "2026.11.30",
       "licenses": [
         {
           "repo": "pallets/flask",
@@ -130,10 +130,10 @@
     }
   },
   "react": {
-    "version": "2026.11.23",
-    "engine": "1.108.485",
+    "version": "2026.11.30",
+    "engine": "1.108.510",
     "repos": {
-      "facebook/react": "33e52451f2ab39e0a4d186256b2b4d55277e6041"
+      "facebook/react": "edae846a9a17442c00429f2b15375afbfa0376c9"
     },
     "catalog": {
       "id": "react",
@@ -143,12 +143,12 @@
         "facebook/react"
       ],
       "free": false,
-      "version": "2026.11.23",
+      "version": "2026.11.30",
       "filename": "react.zip",
-      "symbols": 35313,
-      "size_mb": 5.05,
-      "size": "5.05 MB",
-      "indexed_date": "2026.11.23",
+      "symbols": 34740,
+      "size_mb": 5.0,
+      "size": "5.0 MB",
+      "indexed_date": "2026.11.30",
       "licenses": [
         {
           "repo": "facebook/react",
@@ -158,10 +158,10 @@
     }
   },
   "langchain": {
-    "version": "2026.11.23",
-    "engine": "1.108.485",
+    "version": "2026.11.30",
+    "engine": "1.108.510",
     "repos": {
-      "langchain-ai/langchain": "4af34be7bee448ef32ea4f100b61e6df09a74cf6"
+      "langchain-ai/langchain": "1b7450c8f3708b90dee1954f3bbc453d364f4c5d"
     },
     "catalog": {
       "id": "langchain",
@@ -171,12 +171,12 @@
         "langchain-ai/langchain"
       ],
       "free": false,
-      "version": "2026.11.23",
+      "version": "2026.11.30",
       "filename": "langchain.zip",
-      "symbols": 30121,
-      "size_mb": 5.72,
-      "size": "5.72 MB",
-      "indexed_date": "2026.11.23",
+      "symbols": 30155,
+      "size_mb": 5.74,
+      "size": "5.74 MB",
+      "indexed_date": "2026.11.30",
       "licenses": [
         {
           "repo": "langchain-ai/langchain",
@@ -186,10 +186,10 @@
     }
   },
   "laravel": {
-    "version": "2026.11.23",
-    "engine": "1.108.485",
+    "version": "2026.11.30",
+    "engine": "1.108.510",
     "repos": {
-      "laravel/framework": "1caec34a347d3bdd875b18d0e279aef9b80435c2"
+      "laravel/framework": "d0c59697a609b295ed8633a0b307a8937a6002ab"
     },
     "catalog": {
       "id": "laravel",
@@ -199,12 +199,12 @@
         "laravel/framework"
       ],
       "free": false,
-      "version": "2026.11.23",
+      "version": "2026.11.30",
       "filename": "laravel.zip",
-      "symbols": 45681,
-      "size_mb": 7.31,
-      "size": "7.31 MB",
-      "indexed_date": "2026.11.23",
+      "symbols": 45871,
+      "size_mb": 7.34,
+      "size": "7.34 MB",
+      "indexed_date": "2026.11.30",
       "licenses": [
         {
           "repo": "laravel/framework",
@@ -214,10 +214,10 @@
     }
   },
   "spring-boot": {
-    "version": "2026.11.23",
-    "engine": "1.108.485",
+    "version": "2026.11.30",
+    "engine": "1.108.510",
     "repos": {
-      "spring-projects/spring-boot": "ebb5e11c70c50469c45f8aada56dd6d477c6b77f"
+      "spring-projects/spring-boot": "bdad4a35b852f68eaf402ddc471beb19c448245f"
     },
     "catalog": {
       "id": "spring-boot",
@@ -227,12 +227,12 @@
         "spring-projects/spring-boot"
       ],
       "free": false,
-      "version": "2026.11.23",
+      "version": "2026.11.30",
       "filename": "spring-boot.zip",
-      "symbols": 89291,
-      "size_mb": 17.66,
-      "size": "17.66 MB",
-      "indexed_date": "2026.11.23",
+      "symbols": 89314,
+      "size_mb": 17.67,
+      "size": "17.67 MB",
+      "indexed_date": "2026.11.30",
       "licenses": [
         {
           "repo": "spring-projects/spring-boot",
@@ -242,8 +242,8 @@
     }
   },
   "mcp-sdk": {
-    "version": "2026.11.23",
-    "engine": "1.108.485",
+    "version": "2026.11.30",
+    "engine": "1.108.510",
     "repos": {
       "modelcontextprotocol/python-sdk": "77001c96f9507be0f4d009b83210a384a5e08bda",
       "modelcontextprotocol/typescript-sdk": "5ee54ee30ddc00a914a3d981880f87fdce0e6246"
@@ -257,12 +257,12 @@
         "modelcontextprotocol/typescript-sdk"
       ],
       "free": false,
-      "version": "2026.11.23",
+      "version": "2026.11.30",
       "filename": "mcp-sdk.zip",
       "symbols": 36064,
-      "size_mb": 5.69,
-      "size": "5.69 MB",
-      "indexed_date": "2026.11.23",
+      "size_mb": 5.7,
+      "size": "5.7 MB",
+      "indexed_date": "2026.11.30",
       "licenses": [
         {
           "repo": "modelcontextprotocol/python-sdk",
@@ -276,11 +276,11 @@
     }
   },
   "anthropic-sdk": {
-    "version": "2026.11.23",
-    "engine": "1.108.485",
+    "version": "2026.11.30",
+    "engine": "1.108.510",
     "repos": {
-      "anthropics/anthropic-sdk-python": "8baaef1c4d23b2e4861d05da0dca65252e879eb8",
-      "anthropics/anthropic-sdk-typescript": "3edf5ebe90b1b40a5ed3b065139b3c7727c88b01"
+      "anthropics/anthropic-sdk-python": "f1edcd7d751a4cd6d72cf8b6454930d8aab2c97c",
+      "anthropics/anthropic-sdk-typescript": "554d74b26bebc9d065372aa5919d2a7fa6df9b3c"
     },
     "catalog": {
       "id": "anthropic-sdk",
@@ -291,12 +291,12 @@
         "anthropics/anthropic-sdk-typescript"
       ],
       "free": false,
-      "version": "2026.11.23",
+      "version": "2026.11.30",
       "filename": "anthropic-sdk.zip",
-      "symbols": 42526,
-      "size_mb": 7.06,
-      "size": "7.06 MB",
-      "indexed_date": "2026.11.23",
+      "symbols": 43927,
+      "size_mb": 7.32,
+      "size": "7.32 MB",
+      "indexed_date": "2026.11.30",
       "licenses": [
         {
           "repo": "anthropics/anthropic-sdk-python",
